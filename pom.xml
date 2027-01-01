@@ -45,7 +45,7 @@
     <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
     <java.version>11</java.version>
     <version.jaxb2_commons-basics>3.0.0</version.jaxb2_commons-basics>
-    <version.jaxb>4.0.9</version.jaxb>
+    <version.jaxb>4.0.10</version.jaxb>
     <buildNumber /><!-- set by build-helper-maven-plugin -->
     <maven.version /><!-- set by build-helper-maven-plugin -->
     <ccxjc.gpg.keyname /><!-- should be set in settings.xml -->
@@ -178,7 +178,7 @@
         <plugin>
           <groupId>org.apache.maven.plugins</groupId>
           <artifactId>maven-surefire-plugin</artifactId>
-          <version>3.6.1</version>
+          <version>3.7.0</version>
           <configuration>
             <redirectTestOutputToFile>true</redirectTestOutputToFile>
           </configuration>
@@ -206,7 +206,7 @@
         <plugin>
           <groupId>org.apache.maven.plugins</groupId>
           <artifactId>maven-source-plugin</artifactId>
-          <version>3.4.0</version>
+          <version>3.5.0</version>
           <configuration>
             <archive>
               <index>true</index>
@@ -267,7 +267,7 @@
         <plugin>
           <groupId>org.apache.maven.plugins</groupId>
           <artifactId>maven-enforcer-plugin</artifactId>
-          <version>3.7.0</version>
+          <version>3.8.0</version>
           <executions>
             <execution>
               <id>default-enforce</id>
@@ -296,7 +296,7 @@
         <plugin>
           <groupId>org.codehaus.mojo</groupId>
           <artifactId>build-helper-maven-plugin</artifactId>
-          <version>3.8.0</version>
+          <version>3.9.0</version>
           <executions>
             <execution>
               <id>default-timestamp-property</id>
